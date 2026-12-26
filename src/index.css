@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #050505;
+    --bg-charcoal: #0b0b0e;
+    --bg-panel: #101014;
+    --border-hairline: rgba(255, 255, 255, 0.09);
+    --accent-crimson: #e11d2e;
+    --accent-crimson-bright: #ff1e27;
+    --accent-orange: #ff3b1f;
+    --text-primary: #ffffff;
+    --text-muted: #9ca3af;
+    --text-dim: #6b7280;
+  }
+
+  html {
+    background-color: #050505;
+    color: #ffffff;
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #050505;
+    color: #ffffff;
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.text-stroke-white {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.34);
+  color: transparent;
+}
+
+.text-stroke-white:hover {
+  -webkit-text-stroke: 1.5px rgba(225, 29, 46, 0.85);
+}
+
+.crimson-glow {
+  box-shadow:
+    0 0 40px rgba(225, 29, 46, 0.38),
+    0 0 90px rgba(255, 59, 31, 0.2),
+    inset 0 0 28px rgba(255, 255, 255, 0.12);
+}
+
+.panel-border {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.panel-border-hover {
+  transition: border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.panel-border-hover:hover {
+  border-color: rgba(225, 29, 46, 0.55);
+  box-shadow: 0 18px 45px -18px rgba(225, 29, 46, 0.28);
+}
+
+/* Marquee animation matching reference ticker */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle scanline & noise film grain */
+.bg-noise {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom slim crimson scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e11d2e;
+}
