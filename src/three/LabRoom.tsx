@@ -2,13 +2,13 @@ import { useMemo, useRef, useState } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html, MeshReflectorMaterial, RoundedBox, Text } from '@react-three/drei';
 import * as THREE from 'three';
-import { LabStationId } from '../data/labStations';
+import { DrawerSectionId, LabStationId } from '../data/labStations';
 
 interface LabRoomProps {
   poweredOn: boolean;
   activeStation: LabStationId;
   onSelectStation: (id: LabStationId) => void;
-  onOpenDrawer: (section: 'about' | 'projects' | 'timeline' | 'statement' | 'toolkit' | 'contact') => void;
+  onOpenDrawer: (section: DrawerSectionId) => void;
 }
 
 function LedStrip({

@@ -4,7 +4,7 @@ import { Environment, OrbitControls, Sparkles } from '@react-three/drei';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import * as THREE from 'three';
 import gsap from 'gsap';
-import { LAB_STATIONS, LabStationId, WorkstationTab } from '../data/labStations';
+import { DrawerSectionId, LAB_STATIONS, LabStationId, WorkstationTab } from '../data/labStations';
 import { LabRoom } from './LabRoom';
 import { WorkstationDesk } from './WorkstationDesk';
 import { AvatarStage } from './AvatarStage';
@@ -16,7 +16,7 @@ interface LabCanvasProps {
   onTogglePower: () => void;
   activeTab: WorkstationTab;
   onSelectTab: (tab: WorkstationTab) => void;
-  onOpenDrawer: (section: 'about' | 'projects' | 'timeline' | 'statement' | 'toolkit' | 'contact') => void;
+  onOpenDrawer: (section: DrawerSectionId) => void;
   introReady: boolean;
 }
 

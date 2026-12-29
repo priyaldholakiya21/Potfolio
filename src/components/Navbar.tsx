@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { id: 'projects', label: 'Work' },
   { id: 'timeline', label: 'Timeline' },
   { id: 'toolkit', label: 'Toolkit' },
+  { id: 'resume', label: 'Resume' },
   { id: 'contact', label: 'Contact' },
 ];
 

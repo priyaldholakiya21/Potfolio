@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { Award, Cpu, ExternalLink, Github, Linkedin, Mail, Power, Terminal } from 'lucide-react';
-import { IDENTITY, PROJECTS, TOOLKIT_PANELS } from '../data/portfolioData';
-import { WorkstationTab } from '../data/labStations';
+import { Award, Cpu, ExternalLink, FileText, Github, Linkedin, Mail, Power, Printer, Terminal } from 'lucide-react';
+import { IDENTITY, PROJECTS, RESUME_DATA, TOOLKIT_PANELS } from '../data/portfolioData';
+import { DrawerSectionId, WorkstationTab } from '../data/labStations';
 
 interface MonitorOSProps {
   poweredOn: boolean;
@@ -9,7 +9,7 @@ interface MonitorOSProps {
   activeTab: WorkstationTab;
   onSelectTab: (tab: WorkstationTab) => void;
   onFocusWorkstation: () => void;
-  onOpenDrawer: (section: 'about' | 'projects' | 'timeline' | 'statement' | 'toolkit' | 'contact') => void;
+  onOpenDrawer: (section: DrawerSectionId) => void;
 }
 
 const OS_TABS: { id: WorkstationTab; label: string }[] = [
@@ -18,6 +18,7 @@ const OS_TABS: { id: WorkstationTab; label: string }[] = [
   { id: 'careersphere', label: 'CareerSphere' },
   { id: 'edtube', label: 'EdTube' },
   { id: 'toolkit', label: 'Toolkit' },
+  { id: 'resume', label: 'Resume' },
   { id: 'contact', label: 'Contact' },
 ];
 
@@ -344,6 +345,89 @@ export function MonitorOS({
                 className="bg-[#e11d2e] px-3 py-1 font-mono-tech text-[10px] font-bold uppercase text-white cursor-pointer"
               >
                 Open Interactive Toolkit →
+              </button>
+            </div>
+          </div>
+        )}
+
+        {activeTab === 'resume' && (
+          <div className="flex h-full flex-col justify-between">
+            <div className="flex items-center justify-between">
+              <div>
+                <div className="font-mono-tech text-[10px] uppercase tracking-widest text-[#e11d2e]">
+                  ACADEMIC &amp; TECHNICAL CV
+                </div>
+                <h3 className="mt-0.5 font-display text-3xl font-black italic uppercase leading-none text-white">
+                  PRIYAL DHOLAKIYA <span className="text-[#e11d2e]">RESUME</span>
+                </h3>
+              </div>
+              <span className="border border-white/15 bg-black px-2.5 py-1 font-mono-tech text-[10px] text-zinc-300">
+                CGPA 9.76 · 2024–2028
+              </span>
+            </div>
+
+            <div className="grid grid-cols-12 gap-3 my-auto">
+              <div className="col-span-7 border border-white/10 bg-[#0b0b10] p-3">
+                <div className="font-mono-tech text-[9px] font-bold uppercase tracking-wider text-[#e11d2e]">
+                  Summary &amp; Research
+                </div>
+                <p className="mt-1.5 text-[10.5px] leading-relaxed text-zinc-300 line-clamp-4">
+                  {RESUME_DATA.summary}
+                </p>
+                <div className="mt-2 font-mono-tech text-[9.5px] text-[#ff5a47]">
+                  ★ Best Poster (In-Person), ICRAET-2026 · Odoo &amp; National Highway Hackathons
+                </div>
+              </div>
+
+              <div className="col-span-5 border border-white/10 bg-[#0b0b10] p-3 flex flex-col justify-between">
+                <div>
+                  <div className="font-mono-tech text-[9px] font-bold uppercase tracking-wider text-[#e11d2e]">
+                    Core Stack &amp; Projects
+                  </div>
+                  <div className="mt-1.5 text-[10px] leading-snug text-zinc-300">
+                    Python · Java · C/C++ · Django · DRF · React.js · NLP · BERT · PostgreSQL
+                  </div>
+                </div>
+                <div className="mt-2 border-t border-white/10 pt-2 text-[9.5px] text-zinc-400">
+                  4 Projects: TrustScan, CareerSphere, EdTube, N J Jewellers
+                </div>
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between border-t border-white/10 pt-2.5">
+              <div className="flex items-center gap-2">
+                <a
+                  href={RESUME_DATA.resumeHtmlUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="inline-flex items-center gap-1.5 border border-white/15 bg-black px-3 py-1 font-mono-tech text-[10px] uppercase text-zinc-200 hover:border-[#e11d2e]"
+                >
+                  <FileText className="h-3 w-3 text-[#e11d2e]" />
+                  <span>Open Formal A4</span>
+                </a>
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    const w = window.open(RESUME_DATA.resumeHtmlUrl, '_blank', 'noopener,noreferrer');
+                    if (w) w.addEventListener('load', () => w.print());
+                  }}
+                  className="inline-flex items-center gap-1.5 border border-white/15 bg-black px-3 py-1 font-mono-tech text-[10px] uppercase text-zinc-200 hover:border-[#e11d2e] cursor-pointer"
+                >
+                  <Printer className="h-3 w-3 text-[#e11d2e]" />
+                  <span>Print / Save PDF</span>
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onOpenDrawer('resume');
+                }}
+                className="bg-[#e11d2e] px-3 py-1 font-mono-tech text-[10px] font-bold uppercase text-white cursor-pointer"
+              >
+                Open Full Resume →
               </button>
             </div>
           </div>

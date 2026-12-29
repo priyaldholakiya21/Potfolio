@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ArrowUpRight, Github, Mail } from 'lucide-react';
+import { ArrowUpRight, FileText, Github, Mail } from 'lucide-react';
 import { HERO_TICKER_ITEMS, IDENTITY } from '../data/portfolioData';
 import { HeroScene } from '../three/HeroScene';
 import { TechTicker } from '../components/TechTicker';
@@ -143,7 +143,7 @@ export function HeroSection({ ready, onNavigate }: HeroSectionProps) {
               {IDENTITY.heroShortIntro}
             </p>
 
-            {/* Contact & GitHub Buttons */}
+            {/* Contact, Resume & GitHub Buttons */}
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <button
                 onClick={() => onNavigate('contact')}
@@ -152,6 +152,14 @@ export function HeroSection({ ready, onNavigate }: HeroSectionProps) {
                 <Mail className="h-4 w-4" />
                 <span>Contact Me</span>
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </button>
+
+              <button
+                onClick={() => onNavigate('resume')}
+                className="inline-flex items-center gap-2 rounded-full border border-[#e11d2e]/60 bg-[#e11d2e]/15 px-5 py-2.5 text-xs sm:text-sm font-semibold text-white backdrop-blur-md transition-all hover:bg-[#e11d2e] cursor-pointer"
+              >
+                <FileText className="h-4 w-4" />
+                <span>Resume</span>
               </button>
 
               <a

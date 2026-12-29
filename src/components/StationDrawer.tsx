@@ -1,19 +1,15 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { X } from 'lucide-react';
+import { DrawerSectionId } from '../data/labStations';
 import { AboutSection } from '../sections/AboutSection';
 import { ProjectsSection } from '../sections/ProjectsSection';
 import { TimelineSection } from '../sections/TimelineSection';
 import { StatementSection } from '../sections/StatementSection';
 import { ToolkitSection } from '../sections/ToolkitSection';
+import { ResumeSection } from '../sections/ResumeSection';
 import { ContactSection } from '../sections/ContactSection';
 
-export type DrawerSection =
-  | 'about'
-  | 'projects'
-  | 'timeline'
-  | 'statement'
-  | 'toolkit'
-  | 'contact';
+export type DrawerSection = DrawerSectionId;
 
 interface StationDrawerProps {
   activeSection: DrawerSection | null;
@@ -27,7 +23,8 @@ const TABS: { id: DrawerSection; label: string }[] = [
   { id: 'timeline', label: '03 Timeline' },
   { id: 'statement', label: '04 Ethos' },
   { id: 'toolkit', label: '05 Toolkit' },
-  { id: 'contact', label: '06 Contact' },
+  { id: 'resume', label: '06 Resume' },
+  { id: 'contact', label: '07 Contact' },
 ];
 
 export function StationDrawer({
@@ -93,6 +90,7 @@ export function StationDrawer({
               {activeSection === 'timeline' && <TimelineSection />}
               {activeSection === 'statement' && <StatementSection />}
               {activeSection === 'toolkit' && <ToolkitSection />}
+              {activeSection === 'resume' && <ResumeSection />}
               {activeSection === 'contact' && <ContactSection />}
             </div>
           </motion.aside>

@@ -6,6 +6,15 @@ export type LabStationId =
   | 'server-bay'
   | 'contact-terminal';
 
+export type DrawerSectionId =
+  | 'about'
+  | 'projects'
+  | 'timeline'
+  | 'statement'
+  | 'toolkit'
+  | 'resume'
+  | 'contact';
+
 export interface LabStation {
   id: LabStationId;
   label: string;
@@ -15,7 +24,7 @@ export interface LabStation {
   cameraPos: [number, number, number];
   targetPos: [number, number, number];
   hotspotPos: [number, number, number];
-  drawerSection?: 'about' | 'projects' | 'timeline' | 'statement' | 'toolkit' | 'contact';
+  drawerSection?: DrawerSectionId;
 }
 
 export const LAB_STATIONS: LabStation[] = [
@@ -92,4 +101,5 @@ export type WorkstationTab =
   | 'careersphere'
   | 'edtube'
   | 'toolkit'
+  | 'resume'
   | 'contact';

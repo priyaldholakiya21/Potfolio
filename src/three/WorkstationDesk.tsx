@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html, RoundedBox, Text } from '@react-three/drei';
 import * as THREE from 'three';
-import { LabStationId, WorkstationTab } from '../data/labStations';
+import { DrawerSectionId, LabStationId, WorkstationTab } from '../data/labStations';
 import { MonitorOS } from './MonitorOS';
 
 interface WorkstationDeskProps {
@@ -12,7 +12,7 @@ interface WorkstationDeskProps {
   onSelectStation: (id: LabStationId) => void;
   activeTab: WorkstationTab;
   onSelectTab: (tab: WorkstationTab) => void;
-  onOpenDrawer: (section: 'about' | 'projects' | 'timeline' | 'statement' | 'toolkit' | 'contact') => void;
+  onOpenDrawer: (section: DrawerSectionId) => void;
 }
 
 function SideMonitor({

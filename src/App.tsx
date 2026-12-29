@@ -14,6 +14,7 @@ import { ProjectsSection } from './sections/ProjectsSection';
 import { TimelineSection } from './sections/TimelineSection';
 import { StatementSection } from './sections/StatementSection';
 import { ToolkitSection } from './sections/ToolkitSection';
+import { ResumeSection } from './sections/ResumeSection';
 import { ContactSection } from './sections/ContactSection';
 import { FooterSection } from './sections/FooterSection';
 
@@ -133,6 +134,7 @@ export function App() {
             <TimelineSection />
             <StatementSection />
             <ToolkitSection />
+            <ResumeSection />
             <ContactSection />
           </main>
 

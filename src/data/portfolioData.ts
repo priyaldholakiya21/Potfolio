@@ -266,3 +266,94 @@ export const TOOLKIT_PANELS: ToolkitPanel[] = [
     ],
   },
 ];
+
+export const RESUME_DATA = {
+  headline: 'MATHEMATICS & COMPUTING | SOFTWARE ENGINEERING | AI/ML RESEARCH',
+  phone: '+91 8347380146',
+  location: 'L J University, Ahmedabad, Gujarat | 2024 – 2028',
+  photoUrl: '/assets/professional.png',
+  resumeHtmlUrl: '/resume.html',
+  summary:
+    'Third-year Mathematics and Computing undergraduate at L J University with an official CGPA of 9.76. Strong foundation in programming, data structures, algorithms, database systems, and mathematics. Hands-on software development experience using Python, Django, React.js, REST APIs, and PostgreSQL. Practical AI/ML experience includes independently implementing and training a BERT model for fake review detection using Natural Language Processing. Interested in software engineering and applied machine learning research.',
+  coursework: [
+    'Data Structures and Algorithms',
+    'Database Management Systems',
+    'Theory of Computation',
+    'Computer Organization and Architecture',
+    'Python Programming',
+    'Mathematics',
+  ],
+  skillGroups: [
+    { label: 'Programming Languages', values: 'Python, Java, C, C++' },
+    {
+      label: 'Artificial Intelligence & Machine Learning',
+      values: 'Machine Learning, Natural Language Processing (NLP), BERT, Pandas, NumPy, Scikit-learn',
+    },
+    {
+      label: 'Web Development',
+      values: 'Django, Django REST Framework, React.js, HTML, CSS, JavaScript, REST APIs',
+    },
+    { label: 'Databases', values: 'PostgreSQL, MySQL, MongoDB' },
+    {
+      label: 'Computer Science Fundamentals',
+      values:
+        'Data Structures and Algorithms, Database Management Systems, Object-Oriented Programming, Theory of Computation, Computer Organization and Architecture',
+    },
+    { label: 'Developer Tools', values: 'Git, GitHub, VS Code, Postman, Jupyter Notebook' },
+  ],
+  projects: [
+    {
+      title: 'TrustScan – AI-Powered Fake Review Detection System',
+      tech: 'Python | NLP | BERT | Machine Learning',
+      bullets: [
+        'Developed an AI-powered system to identify potentially fake online reviews using Natural Language Processing techniques.',
+        'Independently implemented and trained a BERT model for fake review detection.',
+        'Applied sentiment inconsistency and duplicate-content analysis to identify suspicious review patterns.',
+        'Presented the research project at ICRAET-2026 and received Best Poster Presentation (In-Person) recognition.',
+      ],
+    },
+    {
+      title: 'CareerSphere – Smart Recruitment Platform',
+      tech: 'React.js | Django REST Framework | PostgreSQL | AI/ML',
+      bullets: [
+        'Developed an AI-powered recruitment platform for job seekers, recruiters, and administrators.',
+        'Designed features for resume analysis, ATS compatibility, skill normalization, candidate matching, and job recommendations.',
+        'Built REST API-based backend architecture using Django REST Framework.',
+      ],
+    },
+    {
+      title: 'EdTube – Educational Video Platform',
+      tech: 'Python | Django | PostgreSQL | Cloudinary',
+      githubUrl: 'https://github.com/priyaldholakiya21/EdTube',
+      bullets: [
+        'Developed an educational video-sharing platform for students and tutors.',
+        'Implemented video uploads, quizzes, points, rankings, and follower functionality.',
+        'Designed database models and backend features using Django.',
+      ],
+    },
+    {
+      title: 'N J Jewellers – Jewellery E-commerce Platform',
+      tech: 'Python | Django | PostgreSQL | HTML | CSS | JavaScript',
+      githubUrl: 'https://github.com/priyaldholakiya21/N-J-Jewellars',
+      bullets: [
+        'Developed an e-commerce website for a 22K gold jewellery business to showcase product collections and support online shopping.',
+        'Built application functionality using Django and PostgreSQL with a responsive user interface.',
+        'Designed the platform around jewellery catalogues and custom manufacturing requirements.',
+      ],
+    },
+  ],
+  achievements: [
+    {
+      highlight: 'Best Poster Presentation (In-Person), ICRAET-2026',
+      detail: '– TrustScan: An AI-Powered Fake Review Detection System Using Natural Language Processing.',
+    },
+    {
+      highlight: 'Odoo Hackathon',
+      detail: '– Participated in Odoo Hackathon.',
+    },
+    {
+      highlight: 'National Highway Hackathon',
+      detail: '– Participated in National Highway Hackathon.',
+    },
+  ],
+};

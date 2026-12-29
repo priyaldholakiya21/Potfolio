@@ -2,6 +2,7 @@ import { useState } from 'react';
 import {
   ArrowUpRight,
   Box,
+  FileText,
   LayoutList,
   Menu,
   Power,
@@ -9,7 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { HERO_TICKER_ITEMS, IDENTITY } from '../data/portfolioData';
-import { LAB_STATIONS, LabStationId } from '../data/labStations';
+import { DrawerSectionId, LAB_STATIONS, LabStationId } from '../data/labStations';
 import { TechTicker } from './TechTicker';
 
 interface LabHUDProps {
@@ -17,7 +18,7 @@ interface LabHUDProps {
   onSelectStation: (id: LabStationId) => void;
   poweredOn: boolean;
   onTogglePower: () => void;
-  onOpenDrawer: (section: 'about' | 'projects' | 'timeline' | 'statement' | 'toolkit' | 'contact') => void;
+  onOpenDrawer: (section: DrawerSectionId) => void;
   onSwitchToEditorial: () => void;
 }
 
@@ -87,8 +88,17 @@ export function LabHUD({
             })}
           </nav>
 
-          {/* Right Controls: Power + Editorial Mode Toggle */}
+          {/* Right Controls: Resume + Power + Editorial Mode Toggle */}
           <div className="pointer-events-auto flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => onOpenDrawer('resume')}
+              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#e11d2e]/70 bg-[#e11d2e]/15 px-3 py-1.5 font-mono-tech text-[11px] uppercase tracking-wider text-white backdrop-blur-md transition-all hover:bg-[#e11d2e] cursor-pointer"
+            >
+              <FileText className="h-3.5 w-3.5 text-[#ff4d3b]" />
+              <span className="hidden sm:inline">Resume</span>
+            </button>
+
             <button
               type="button"
               onClick={onTogglePower}
@@ -190,6 +200,13 @@ export function LabHUD({
                   className="border border-white/15 bg-black/70 px-2.5 py-1 font-mono-tech text-[10px] uppercase tracking-wider text-zinc-300 hover:border-[#e11d2e] hover:text-white cursor-pointer"
                 >
                   Projects
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onOpenDrawer('resume')}
+                  className="border border-white/15 bg-black/70 px-2.5 py-1 font-mono-tech text-[10px] uppercase tracking-wider text-zinc-300 hover:border-[#e11d2e] hover:text-white cursor-pointer"
+                >
+                  Resume / CV
                 </button>
                 <button
                   type="button"
