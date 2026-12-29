@@ -447,7 +447,7 @@ export function WorkstationDesk({
         width={0.86}
         height={0.76}
         title="L J UNIVERSITY"
-        subtitle="B.E. M&C · CGPA 9.76 · 2028"
+        subtitle="B.E. M&C · CGPA 9.92 · 2028"
         poweredOn={poweredOn}
         mode="code"
         onClick={() => {

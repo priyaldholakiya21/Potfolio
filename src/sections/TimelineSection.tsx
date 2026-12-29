@@ -17,7 +17,7 @@ export function TimelineSection() {
     const counter = { value: 0 };
     const ctx = gsap.context(() => {
       gsap.to(counter, {
-        value: 9.76,
+        value: 9.92,
         duration: 1.5,
         ease: 'power2.out',
         scrollTrigger: {
@@ -56,7 +56,7 @@ export function TimelineSection() {
       <div className="mx-auto max-w-[1440px] px-4 sm:px-8">
         <WireframeReveal tag="academic.timeline" tagColor="#e11d2e">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-10">
-            {/* LEFT SIDE: Sticky Academic Foundation & Oversized 9.76 CGPA (matches 00:20-00:24) */}
+            {/* LEFT SIDE: Sticky Academic Foundation & Oversized 9.92 CGPA (matches 00:20-00:24) */}
             <div className="lg:col-span-5">
               <div className="lg:sticky lg:top-28">
                 <div className="flex items-center gap-2 font-mono-tech text-xs uppercase tracking-[0.22em] text-[#e11d2e]">

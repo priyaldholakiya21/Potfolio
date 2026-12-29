@@ -54,7 +54,7 @@ export const LAB_STATIONS: LabStation[] = [
     label: 'Researcher Profile',
     shortLabel: 'Profile',
     code: '02',
-    description: 'Priyal Dholakiya · B.E. Mathematics & Computing (CGPA 9.76).',
+    description: 'Priyal Dholakiya · B.E. Mathematics & Computing (CGPA 9.92).',
     cameraPos: [-2.15, 1.55, 2.15],
     targetPos: [-3.25, 1.32, -0.35],
     hotspotPos: [-3.25, 2.15, -0.35],

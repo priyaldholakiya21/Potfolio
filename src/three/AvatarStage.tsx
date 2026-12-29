@@ -104,7 +104,7 @@ export function AvatarStage({ poweredOn, isActive, onSelect }: AvatarStageProps)
         PRIYAL DHOLAKIYA
       </Text>
       <Text position={[0, 0.19, 0.58]} fontSize={0.036} letterSpacing={0.12} color="#ff5a47" anchorX="center">
-        M&amp;C · CGPA 9.76
+        M&amp;C · CGPA 9.92
       </Text>
 
       <Html position={[0, 2.02, 0]} center zIndexRange={[10, 0]}>

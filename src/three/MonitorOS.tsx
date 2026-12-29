@@ -69,7 +69,7 @@ export function MonitorOS({
           <span>L J UNIVERSITY · M&amp;C</span>
         </div>
         <div className="space-y-2 font-mono-tech text-xs text-zinc-300">
-          <div>[ OK ] Initializing Mathematics &amp; Computing Profile (CGPA 9.76)...</div>
+          <div>[ OK ] Initializing Mathematics &amp; Computing Profile (CGPA 9.92)...</div>
           <div>[ OK ] Mounting NLP &amp; BERT Weights — TrustScan (ICRAET 2026)...</div>
           <div>[ OK ] Connecting Django REST &amp; React Modules — CareerSphere / EdTube...</div>
           <div className="text-[#ff4d3b]">[ READY ] Launching Interactive Lab Interface...</div>
@@ -187,7 +187,7 @@ export function MonitorOS({
                   {IDENTITY.education.institution}
                 </div>
                 <div className="mt-1 font-display text-4xl font-black italic text-white">
-                  9.76 <span className="text-base not-italic text-zinc-400">CGPA</span>
+                  9.92 <span className="text-base not-italic text-zinc-400">CGPA</span>
                 </div>
                 <div className="mt-1 text-[11px] text-zinc-300">
                   B.E. {IDENTITY.education.major} · {IDENTITY.education.graduation}
@@ -362,7 +362,7 @@ export function MonitorOS({
                 </h3>
               </div>
               <span className="border border-white/15 bg-black px-2.5 py-1 font-mono-tech text-[10px] text-zinc-300">
-                CGPA 9.76 · 2024–2028
+                CGPA 9.92 · 2024–2028
               </span>
             </div>
 
@@ -491,7 +491,7 @@ export function MonitorOS({
       {/* Bottom Status Strip */}
       <div className="flex items-center justify-between border-t border-white/10 bg-[#09090d] px-4 py-1.5 font-mono-tech text-[9.5px] uppercase tracking-wider text-zinc-400">
         <span>SYSTEM ONLINE · CLICK ANY MONITOR OR TAB TO INSPECT</span>
-        <span className="text-[#ff4d3b]">CGPA 9.76 · ICRAET 2026</span>
+        <span className="text-[#ff4d3b]">CGPA 9.92 · ICRAET 2026</span>
       </div>
     </div>
   );

@@ -175,7 +175,7 @@ export function ResumeSection() {
                   </p>
                   <div className="mt-3 inline-flex items-baseline gap-2 border border-[#e11d2e]/40 bg-[#e11d2e]/10 px-3 py-1">
                     <span className="font-display text-2xl font-black italic text-[#e11d2e]">
-                      9.76 / 10
+                      9.92 / 10
                     </span>
                     <span className="font-mono-tech text-[10px] uppercase text-zinc-300">
                       Official CGPA

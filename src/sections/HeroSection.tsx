@@ -217,7 +217,7 @@ export function HeroSection({ ready, onNavigate }: HeroSectionProps) {
             </div>
           </motion.div>
 
-          {/* RIGHT SIDE: Academic Info, CGPA 9.76 & Highlights */}
+          {/* RIGHT SIDE: Academic Info, CGPA 9.92 & Highlights */}
           <motion.div
             initial={{ opacity: 0, x: 32 }}
             animate={ready ? { opacity: 1, x: 0 } : {}}

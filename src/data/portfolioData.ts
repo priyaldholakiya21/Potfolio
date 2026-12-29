@@ -53,11 +53,11 @@ export const IDENTITY = {
     institution: 'L J University',
     degree: 'Bachelor of Engineering',
     major: 'Mathematics and Computing',
-    cgpa: '9.76',
+    cgpa: '9.92',
     graduation: '2028',
   },
   heroStats: [
-    { value: '9.76', label: 'Official CGPA' },
+    { value: '9.92', label: 'Official CGPA' },
     { value: '2028', label: 'Expected Grad' },
     { value: 'ICRAET', label: '2026 Best Poster' },
   ],
@@ -92,7 +92,7 @@ export const ABOUT_PILLARS = [
     code: '01',
     title: 'Academic Foundation',
     description:
-      'Pursuing a Bachelor of Engineering in Mathematics and Computing at L J University (CGPA 9.76, expected 2028), pairing mathematical reasoning with Data Structures and Algorithms.',
+      'Pursuing a Bachelor of Engineering in Mathematics and Computing at L J University (CGPA 9.92, expected 2028), pairing mathematical reasoning with Data Structures and Algorithms.',
   },
   {
     code: '02',
@@ -274,7 +274,7 @@ export const RESUME_DATA = {
   photoUrl: '/assets/professional.png',
   resumeHtmlUrl: '/resume.html',
   summary:
-    'Third-year Mathematics and Computing undergraduate at L J University with an official CGPA of 9.76. Strong foundation in programming, data structures, algorithms, database systems, and mathematics. Hands-on software development experience using Python, Django, React.js, REST APIs, and PostgreSQL. Practical AI/ML experience includes independently implementing and training a BERT model for fake review detection using Natural Language Processing. Interested in software engineering and applied machine learning research.',
+    'Third-year Mathematics and Computing undergraduate at L J University with an official CGPA of 9.92. Strong foundation in programming, data structures, algorithms, database systems, and mathematics. Hands-on software development experience using Python, Django, React.js, REST APIs, and PostgreSQL. Practical AI/ML experience includes independently implementing and training a BERT model for fake review detection using Natural Language Processing. Interested in software engineering and applied machine learning research.',
   coursework: [
     'Data Structures and Algorithms',
     'Database Management Systems',
